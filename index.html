@@ -3,17 +3,13 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>KRC Weekly Market Review — Week Ending Thursday, December 24, 2026 (Finviz Live)</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+<title>KRC Weekly Market Review — Week Ending Dec 24, 2026 (4L / 0S)</title>
 <style>
   :root {
     --bg: #05080d;
     --panel: #0b1018;
     --border: #1c2738;
     --border-green: rgba(34, 229, 132, 0.48);
-    --border-red: rgba(255, 77, 109, 0.50);
     --border-amber: rgba(245, 185, 66, 0.50);
     --border-cyan: rgba(56, 189, 248, 0.45);
     --ink: #f8fafc;
@@ -21,14 +17,13 @@
     --mute: #94a3b8;
     --dim: #64748b;
     --green: #22e584;
-    --green-soft: rgba(34, 229, 132, 0.15);
+    --green-soft: rgba(34, 229, 132, 0.14);
     --red: #ff4d6d;
-    --red-soft: rgba(255, 77, 109, 0.15);
     --amber: #f5b942;
     --cyan: #38bdf8;
-    --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
-    --font-body: 'Inter', system-ui, -apple-system, sans-serif;
-    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    --font-display: 'Space Grotesk', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    --font-body: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
     --grad-hero: linear-gradient(180deg, #ffffff 10%, #bae6fd 58%, #38bdf8 100%);
     --grad-brand: linear-gradient(135deg, #38bdf8 0%, #22e584 100%);
@@ -47,19 +42,19 @@
     background-color: var(--bg);
     color: var(--ink);
     font-family: var(--font-body);
-    font-size: 14px;
-    line-height: 1.42;
+    font-size: 13.5px;
+    line-height: 1.4;
     min-height: 100vh;
-    padding: 18px clamp(14px, 2vw, 28px) 24px;
+    padding: 16px clamp(14px, 2vw, 26px) 20px;
     -webkit-font-smoothing: antialiased;
   }
 
   .board {
-    max-width: 1880px;
+    max-width: 1920px;
     margin: 0 auto;
     display: flex;
     flex-direction: column;
-    gap: 13px;
+    gap: 12px;
   }
 
   .g-text {
@@ -84,220 +79,209 @@
     grid-template-columns: 1fr auto 1fr;
     align-items: center;
     gap: 18px;
-    padding: 4px 2px 6px;
+    padding: 2px 2px 4px;
   }
-
-  .brand { display: flex; align-items: center; gap: 14px; }
+  .brand { display: flex; align-items: center; gap: 13px; }
   .brand-badge {
     width: 52px; height: 52px; border-radius: 12px;
     border: 1.5px solid var(--cyan);
-    background: linear-gradient(145deg, rgba(56, 189, 248, 0.20), rgba(34, 229, 132, 0.08), rgba(11, 16, 24, 0.94));
+    background: linear-gradient(145deg, rgba(56, 189, 248, 0.22), rgba(34, 229, 132, 0.08), rgba(11, 16, 24, 0.94));
     box-shadow: 0 0 22px rgba(56, 189, 248, 0.26);
     display: flex; align-items: center; justify-content: center;
-    font-family: var(--font-display); font-weight: 700; font-size: 18px; letter-spacing: 0.05em; flex-shrink: 0;
+    font-family: var(--font-display); font-weight: 800; font-size: 18px; letter-spacing: 0.05em; flex-shrink: 0;
   }
-  .brand-text h2 { font-family: var(--font-display); font-size: 21px; font-weight: 700; letter-spacing: 0.08em; line-height: 1.1; }
-  .brand-text p { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.1em; color: var(--mute); margin-top: 3px; }
+  .brand-text h2 { font-family: var(--font-display); font-size: 21px; font-weight: 800; letter-spacing: 0.08em; line-height: 1.1; }
+  .brand-text p { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: 0.11em; color: var(--mute); margin-top: 3px; }
 
   .title-center { text-align: center; }
   .title-center h1 {
-    font-family: var(--font-display); font-size: clamp(30px, 3.2vw, 46px); font-weight: 700;
-    letter-spacing: 0.08em; line-height: 1.05; text-transform: uppercase;
+    font-family: var(--font-display); font-size: clamp(30px, 3vw, 44px); font-weight: 800;
+    letter-spacing: 0.07em; line-height: 1.04; text-transform: uppercase;
     filter: drop-shadow(0 2px 16px rgba(56, 189, 248, 0.22));
   }
-  .title-sub { font-family: var(--font-mono); font-size: 14px; font-weight: 700; letter-spacing: 0.14em; margin-top: 5px; }
-  .title-flow { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.14em; color: var(--mute); margin-top: 4px; }
+  .title-sub { font-family: var(--font-mono); font-size: 13.5px; font-weight: 700; letter-spacing: 0.13em; margin-top: 4px; }
+  .title-flow { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: 0.14em; color: var(--mute); margin-top: 3px; }
+  .mode-pills { display: flex; justify-content: center; gap: 8px; margin-top: 6px; flex-wrap: wrap; }
   .source-badge {
-    display: inline-block; margin-top: 6px; padding: 3px 10px; border-radius: 999px;
-    font-family: var(--font-mono); font-size: 11px; font-weight: 700; letter-spacing: 0.06em;
+    display: inline-block; padding: 3px 10px; border-radius: 999px;
+    font-family: var(--font-mono); font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em;
     color: #7dd3fc; background: rgba(56, 189, 248, 0.10); border: 1px solid rgba(56, 189, 248, 0.42);
+  }
+  .mode-badge {
+    display: inline-block; padding: 3px 10px; border-radius: 999px;
+    font-family: var(--font-mono); font-size: 10.5px; font-weight: 800; letter-spacing: 0.06em;
+    color: #22e584; background: rgba(34, 229, 132, 0.10); border: 1px solid rgba(34, 229, 132, 0.45);
   }
 
   .spx-box {
     justify-self: end;
     background: linear-gradient(135deg, rgba(14, 42, 32, 0.92), rgba(11, 16, 24, 0.96));
     border: 1px solid var(--border-green); border-radius: 12px; padding: 10px 18px; text-align: right;
-    box-shadow: 0 0 26px rgba(34, 229, 132, 0.14); min-width: 332px;
+    box-shadow: 0 0 26px rgba(34, 229, 132, 0.14); min-width: 344px;
   }
-  .spx-label { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.11em; color: var(--mute); text-transform: uppercase; }
-  .spx-price { font-family: var(--font-mono); font-size: 31px; font-weight: 800; line-height: 1.12; margin-top: 2px; }
-  .spx-delta { font-family: var(--font-mono); font-size: 12.5px; font-weight: 700; margin-top: 2px; }
+  .spx-label { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.10em; color: var(--mute); text-transform: uppercase; }
+  .spx-price { font-family: var(--font-mono); font-size: 32px; font-weight: 800; line-height: 1.12; margin-top: 2px; }
+  .spx-delta { font-family: var(--font-mono); font-size: 12px; font-weight: 700; margin-top: 2px; }
 
-  /* ROW 1: INDEXES + REGIME */
-  .index-strip { display: grid; grid-template-columns: repeat(4, 1fr) 1.42fr; gap: 12px; }
+  /* ROW 1: 4-CARD INDEX STRIP (NO 5TH REGIME CARD) */
+  .index-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
   .idx-card {
     background: linear-gradient(180deg, rgba(16, 24, 38, 0.96), rgba(9, 13, 21, 0.98));
-    border: 1px solid var(--border); border-radius: 12px; padding: 13px 16px;
-    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    border: 1px solid var(--border); border-radius: 12px; padding: 13px 18px;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
   }
   .idx-card.green-edge { border-color: var(--border-green); box-shadow: inset 0 0 26px rgba(34, 229, 132, 0.06); }
   .idx-card.mixed-edge { border-color: var(--border-amber); box-shadow: inset 0 0 26px rgba(245, 185, 66, 0.05); }
-  .idx-card.regime-bull {
-    border-color: var(--border-green);
-    background: linear-gradient(135deg, rgba(34, 229, 132, 0.14), rgba(245, 185, 66, 0.06), rgba(11, 16, 24, 0.98));
-  }
   .idx-id { display: flex; flex-direction: column; }
-  .idx-sym { font-family: var(--font-display); font-size: 24px; font-weight: 700; line-height: 1.08; }
-  .idx-name { font-size: 12.5px; color: var(--mute); margin-top: 2px; }
-  .idx-metrics { display: flex; gap: 16px; align-items: baseline; }
+  .idx-sym { font-family: var(--font-display); font-size: 25px; font-weight: 800; line-height: 1.08; }
+  .idx-name { font-family: var(--font-mono); font-size: 12px; color: var(--mute); margin-top: 3px; }
+  .idx-metrics { display: flex; gap: 20px; align-items: baseline; }
   .metric-col { text-align: right; }
-  .metric-lbl { font-family: var(--font-mono); font-size: 12px; color: var(--mute); letter-spacing: 0.05em; }
-  .metric-val { font-family: var(--font-mono); font-size: 21px; font-weight: 800; line-height: 1.18; white-space: nowrap; }
-  .regime-left { display: flex; flex-direction: column; }
-  .regime-kicker { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.12em; color: var(--mute); }
-  .regime-title { font-family: var(--font-display); font-size: 23px; font-weight: 800; letter-spacing: 0.05em; margin-top: 2px; white-space: nowrap; }
-  .regime-notes { text-align: right; font-size: 12.5px; color: var(--ink-soft); line-height: 1.38; }
+  .metric-lbl { font-family: var(--font-mono); font-size: 11px; color: var(--mute); letter-spacing: 0.06em; }
+  .metric-val { font-family: var(--font-mono); font-size: 22px; font-weight: 800; line-height: 1.15; white-space: nowrap; }
 
   .pos { color: var(--green); }
   .neg { color: var(--red); }
   .amb { color: var(--amber); }
 
-  /* ROW 2 & ROW 3: 6-COLUMN MAIN GRID */
-  .grid-6 { display: grid; grid-template-columns: 1.56fr repeat(5, 1fr); gap: 12px; align-items: stretch; }
+  /* ROW 2 & ROW 3: 5-COLUMN MATRIX (SECTORS + 4 LONG / 0 SHORT) */
+  .grid-5 { display: grid; grid-template-columns: 1.52fr repeat(4, 1fr); gap: 12px; align-items: stretch; }
   .panel {
     background: linear-gradient(180deg, rgba(14, 21, 33, 0.96), rgba(9, 13, 21, 0.98));
-    border: 1px solid var(--border); border-radius: 12px; padding: 13px 12px 12px;
+    border: 1px solid var(--border); border-radius: 12px; padding: 13px 13px 12px;
     display: flex; flex-direction: column; justify-content: space-between;
   }
   .panel.sectors-panel { border-color: var(--border-cyan); box-shadow: inset 0 1px 0 rgba(56, 189, 248, 0.22); }
-  .panel.long-panel { border-color: var(--border-green); box-shadow: inset 0 1px 0 rgba(34, 229, 132, 0.20); }
-  .panel.short-panel { border-color: var(--border-red); box-shadow: inset 0 1px 0 rgba(255, 77, 109, 0.20); }
+  .panel.long-panel { border-color: var(--border-green); box-shadow: inset 0 1px 0 rgba(34, 229, 132, 0.22); }
 
   .panel-head { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; margin-bottom: 3px; }
-  .panel-title { font-family: var(--font-display); font-size: 14px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
-  .panel-score { font-family: var(--font-mono); font-size: 15px; font-weight: 800; white-space: nowrap; }
-  .panel-sub { font-family: var(--font-mono); font-size: 11px; color: var(--mute); margin-bottom: 9px; }
+  .panel-title { font-family: var(--font-display); font-size: 14.5px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; }
+  .panel-score { font-family: var(--font-mono); font-size: 15.5px; font-weight: 800; white-space: nowrap; }
+  .panel-sub { font-family: var(--font-mono); font-size: 11px; color: var(--mute); margin-bottom: 8px; }
 
   table.data-tbl { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
   table.data-tbl th {
     font-family: var(--font-mono); font-size: 10.5px; font-weight: 700; color: var(--mute);
-    text-align: right; padding: 0 3px 6px; border-bottom: 1px solid rgba(255, 255, 255, 0.08); letter-spacing: 0.03em;
+    text-align: right; padding: 0 3px 5px; border-bottom: 1px solid rgba(255, 255, 255, 0.08); letter-spacing: 0.03em;
   }
   table.data-tbl th:first-child { text-align: left; padding-left: 0; }
   table.data-tbl td {
-    font-family: var(--font-mono); font-size: 12px; font-weight: 700; text-align: right; padding: 5px 3px; white-space: nowrap;
+    font-family: var(--font-mono); font-size: 12px; font-weight: 700; text-align: right; padding: 4.5px 3px; white-space: nowrap;
   }
   table.data-tbl td:first-child {
-    font-family: var(--font-body); font-size: 12.5px; font-weight: 600; text-align: left; padding-left: 8px;
+    font-family: var(--font-body); font-size: 12.2px; font-weight: 600; text-align: left; padding-left: 8px;
     color: var(--ink); position: relative;
   }
-  table.data-tbl tr.fail td:first-child { color: var(--mute); }
-  table.data-tbl tr.fail td { opacity: 0.72; }
-
-  .bar-long::before, .bar-watch::before, .bar-short::before, .bar-neutral::before {
+  table.data-tbl tr.skipped-row td { opacity: 0.62; font-style: italic; }
+  .bar-long::before, .bar-skip::before, .bar-neutral::before {
     content: ""; position: absolute; left: 0; top: 4px; bottom: 4px; width: 3px; border-radius: 2px;
   }
   .bar-long::before { background: linear-gradient(180deg, #22e584, #38bdf8); }
-  .bar-watch::before { background: linear-gradient(180deg, #fde047, #f59e0b); }
-  .bar-short::before { background: linear-gradient(180deg, #ff4d6d, #fb923c); }
+  .bar-skip::before { background: #f5b942; opacity: 0.65; }
   .bar-neutral::before { background: #334155; }
 
   .tag-pill {
-    display: inline-block; font-family: var(--font-mono); font-size: 10px; font-weight: 700;
+    display: inline-block; font-family: var(--font-mono); font-size: 9.5px; font-weight: 800;
     padding: 1px 4px; border-radius: 4px; margin-left: 4px; vertical-align: middle;
   }
   .tag-l { background: var(--green-soft); color: var(--green); border: 1px solid rgba(34, 229, 132, 0.45); }
-  .tag-s { background: var(--red-soft); color: var(--red); border: 1px solid rgba(255, 77, 109, 0.45); }
+  .tag-skip { background: rgba(245, 185, 66, 0.12); color: var(--amber); border: 1px solid rgba(245, 185, 66, 0.45); }
+
+  .rk-up { color: var(--green); font-size: 10px; }
+  .rk-dn { color: var(--red); font-size: 10px; }
+  .rk-fl { color: var(--dim); font-size: 10px; }
 
   .sector-footnote {
-    margin-top: 10px; padding-top: 9px; border-top: 1px solid rgba(255, 255, 255, 0.08);
-    font-size: 11.5px; line-height: 1.44; color: var(--mute);
+    margin-top: 9px; padding-top: 8px; border-top: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 11.4px; line-height: 1.42; color: var(--mute);
   }
-  .sector-footnote strong { color: var(--ink); font-weight: 600; }
+  .sector-footnote strong { color: var(--ink); font-weight: 700; }
+
+  /* SUB-INDUSTRY CARDS INSIDE EACH SECTOR */
+  .sub-list { display: flex; flex-direction: column; gap: 7px; margin-top: 2px; }
+  .sub-item {
+    background: rgba(18, 28, 43, 0.65); border: 1px solid rgba(255,255,255,0.06);
+    border-left: 3px solid var(--green); border-radius: 7px; padding: 7px 9px;
+  }
+  .sub-item.filtered {
+    border-left-color: #64748b; background: rgba(15, 21, 32, 0.55); opacity: 0.72;
+  }
+  .sub-name { font-size: 12.2px; font-weight: 700; color: var(--ink); display: flex; justify-content: space-between; align-items: center; }
+  .sub-tag { font-family: var(--font-mono); font-size: 9.5px; font-weight: 700; color: var(--green); letter-spacing: 0.04em; }
+  .sub-item.filtered .sub-tag { color: var(--amber); }
+  .sub-meta { font-size: 11.2px; color: var(--mute); margin-top: 2px; line-height: 1.32; }
+
+  .catalyst-note {
+    margin-top: 9px; padding: 8px 9px; border-radius: 7px;
+    background: rgba(245, 185, 66, 0.07); border: 1px solid rgba(245, 185, 66, 0.35);
+    font-size: 11.4px; line-height: 1.38; color: var(--ink-soft);
+  }
+  .catalyst-note strong { color: #fde047; }
 
   .callout-pill {
-    margin-top: 12px; border-radius: 7px; padding: 7px 9px; font-size: 11.8px; line-height: 1.36;
+    margin-top: 8px; border-radius: 7px; padding: 6px 9px; font-size: 11.5px; line-height: 1.34;
     color: var(--ink-soft); background: rgba(16, 23, 35, 0.92); border: 1px solid var(--border);
   }
   .callout-pill.green-pill { border-color: rgba(34, 229, 132, 0.45); background: rgba(34, 229, 132, 0.08); }
-  .callout-pill.amber-pill { border-color: rgba(245, 185, 66, 0.45); background: rgba(245, 185, 66, 0.08); }
-  .callout-pill.red-pill   { border-color: rgba(255, 77, 109, 0.45); background: rgba(255, 77, 109, 0.08); }
-  .callout-tag { font-family: var(--font-mono); font-size: 10.5px; font-weight: 800; letter-spacing: 0.07em; margin-right: 6px; text-transform: uppercase; }
+  .callout-tag { font-family: var(--font-mono); font-size: 10px; font-weight: 800; letter-spacing: 0.07em; margin-right: 6px; text-transform: uppercase; }
 
-  /* ROW 3: HOW TO USE + CANDIDATE TICKERS */
+  /* ROW 3: HOW TO USE + LIQUID OPTIONABLE CANDIDATES */
   .guide-panel {
-    border-color: rgba(34, 229, 132, 0.36);
+    border-color: rgba(34, 229, 132, 0.38);
     background: linear-gradient(160deg, rgba(16, 36, 38, 0.68), rgba(9, 13, 21, 0.98));
   }
-  .guide-copy { font-size: 12.8px; line-height: 1.48; color: var(--ink-soft); display: flex; flex-direction: column; gap: 10px; margin-top: 6px; }
+  .guide-copy { font-size: 12.2px; line-height: 1.44; color: var(--ink-soft); display: flex; flex-direction: column; gap: 8px; margin-top: 5px; }
   .guide-copy strong { color: #ffffff; }
   .warn-legend {
-    display: flex; align-items: flex-start; gap: 8px; padding: 8px 9px; border-radius: 7px;
-    background: rgba(245, 185, 66, 0.09); border: 1px solid rgba(245, 185, 66, 0.42); font-size: 11.8px; line-height: 1.4;
+    display: flex; align-items: flex-start; gap: 7px; padding: 7px 9px; border-radius: 7px;
+    background: rgba(245, 185, 66, 0.09); border: 1px solid rgba(245, 185, 66, 0.42); font-size: 11.4px; line-height: 1.38;
   }
 
-  .ticker-group { margin-top: 10px; }
-  .ticker-group:first-of-type { margin-top: 6px; }
+  .ticker-group { margin-top: 9px; }
+  .ticker-group:first-of-type { margin-top: 5px; }
   .tg-head { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; margin-bottom: 5px; }
-  .tg-name { font-size: 12.8px; font-weight: 700; color: var(--ink); }
-  .tg-stats { font-family: var(--font-mono); font-size: 10.8px; color: var(--mute); white-space: nowrap; }
+  .tg-name { font-size: 12.2px; font-weight: 700; color: var(--ink); }
+  .tg-stats { font-family: var(--font-mono); font-size: 10px; color: var(--mute); white-space: nowrap; }
   .pills { display: flex; flex-wrap: wrap; gap: 5px; }
-  .pill { font-family: var(--font-mono); font-size: 11.8px; font-weight: 700; padding: 3.5px 7.5px; border-radius: 6px; letter-spacing: 0.03em; border: 1px solid transparent; }
-  .pill-long { background: rgba(16, 48, 38, 0.88); border-color: rgba(34, 229, 132, 0.45); color: #ecfdf5; }
-  .pill-short { background: rgba(58, 18, 30, 0.88); border-color: rgba(255, 77, 109, 0.45); color: #fff1f2; }
-  .pill-warn { background: rgba(70, 50, 12, 0.92); border-color: var(--amber); color: #fde047; }
-
-  /* ROW 4: MARKET NOTES, LEVELS & ROTATION */
-  .intel-strip { display: grid; grid-template-columns: 1fr 1fr 1.65fr; gap: 12px; }
-  .intel-card {
-    background: linear-gradient(180deg, rgba(14, 21, 33, 0.95), rgba(9, 13, 21, 0.98));
-    border: 1px solid var(--border-cyan); border-radius: 12px; padding: 12px 15px;
-    box-shadow: inset 0 1px 0 rgba(56, 189, 248, 0.16);
+  .pill {
+    font-family: var(--font-mono); font-size: 12px; font-weight: 800;
+    padding: 3.5px 8px; border-radius: 6px; letter-spacing: 0.03em;
+    background: rgba(16, 48, 38, 0.88); border: 1px solid rgba(34, 229, 132, 0.48); color: #ecfdf5;
   }
-  .intel-title { font-family: var(--font-display); font-size: 14.5px; font-weight: 700; letter-spacing: 0.04em; margin-bottom: 6px; }
-  .intel-copy { font-size: 12.6px; line-height: 1.46; color: var(--ink-soft); display: flex; flex-direction: column; gap: 6px; }
-  .intel-copy strong { color: #ffffff; }
+  .pill-note { font-size: 10.5px; color: var(--mute); margin-top: 3px; font-family: var(--font-mono); }
 
-  /* ROW 5: WEEK AHEAD */
+  /* ROW 4: WEEK AHEAD 5-DAY STRIP */
   .week-ahead { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
   .day-card {
     background: linear-gradient(180deg, rgba(14, 21, 33, 0.94), rgba(9, 13, 21, 0.98));
-    border: 1px solid var(--border); border-radius: 12px; padding: 11px 13px;
+    border: 1px solid var(--border); border-radius: 12px; padding: 10px 13px;
   }
-  .day-title { font-family: var(--font-mono); font-size: 13px; font-weight: 800; letter-spacing: 0.08em; margin-bottom: 6px; }
-  .day-list { list-style: none; display: flex; flex-direction: column; gap: 4.5px; font-size: 12.5px; color: var(--ink-soft); }
-  .day-list li { position: relative; padding-left: 12px; }
+  .day-title { font-family: var(--font-mono); font-size: 12.5px; font-weight: 800; letter-spacing: 0.08em; margin-bottom: 5px; }
+  .day-list { list-style: none; display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--ink-soft); }
+  .day-list li { position: relative; padding-left: 11px; }
   .day-list li::before { content: "•"; position: absolute; left: 0; color: var(--dim); }
   .day-list li.key-event { color: #ffffff; font-weight: 700; }
   .day-list li.key-event::before { color: var(--amber); }
 
   /* FOOTER */
   .mantra-wrap { text-align: center; padding-top: 2px; }
-  .mantra { font-family: var(--font-mono); font-size: 13px; font-weight: 700; letter-spacing: 0.26em; }
+  .mantra { font-family: var(--font-mono); font-size: 12.5px; font-weight: 800; letter-spacing: 0.26em; }
   .sources-bar {
     display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px;
-    border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 8px; font-size: 11.5px; color: var(--mute);
+    border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 7px; font-size: 11px; color: var(--mute);
   }
   .sources-bar a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px dotted rgba(148, 163, 184, 0.5); }
-  .sources-bar a:hover { color: var(--cyan); }
 
-  @media (max-width: 1460px) {
-    .grid-6 { grid-template-columns: repeat(3, 1fr); }
-    .index-strip { grid-template-columns: repeat(3, 1fr); }
-    .intel-strip { grid-template-columns: 1fr; }
+  @media (max-width: 1400px) {
+    .grid-5 { grid-template-columns: repeat(2, 1fr); }
+    .index-strip { grid-template-columns: repeat(2, 1fr); }
   }
-  @media (max-width: 860px) {
+  @media (max-width: 820px) {
     .topbar { grid-template-columns: 1fr; text-align: center; }
     .brand { justify-content: center; }
-    .spx-box { justify-self: center; text-align: center; }
-    .index-strip, .grid-6, .week-ahead, .intel-strip { grid-template-columns: 1fr; }
+    .spx-box { justify-self: center; text-align: center; min-width: 0; width: 100%; }
+    .index-strip, .grid-5, .week-ahead { grid-template-columns: 1fr; }
   }
-
-  .rk-up { color: var(--green); font-size: 10.5px; }
-  .rk-dn { color: var(--red); font-size: 10.5px; }
-  .rk-fl { color: var(--dim); font-size: 10.5px; }
-  .ema-ladder { margin-top: 8px; padding-top: 6px; border-top: 1px solid rgba(255,255,255,0.08); }
-  .ema-grid {
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 4px;
-    font-family: var(--font-mono); font-size: 11px;
-  }
-  .ema-chip {
-    background: rgba(16, 24, 38, 0.9); border: 1px solid var(--border); border-radius: 6px;
-    padding: 4px 7px; display: flex; justify-content: space-between; align-items: center;
-  }
-  .ema-chip.ema-sup { border-color: rgba(34,229,132,0.45); }
-  .ema-chip.ema-res { border-color: rgba(255,77,109,0.45); }
-  .ema-chip.ema-cur { border-color: rgba(245,185,66,0.65); background: rgba(245,185,66,0.10); }
 </style>
 </head>
 <body>
@@ -315,24 +299,56 @@
 
     <div class="title-center">
       <h1><span class="g-text g-hero">Weekly Market Review</span></h1>
-      <div class="title-sub"><span class="g-text g-cyan">WEEK ENDING THURSDAY &middot; DECEMBER 24, 2026 (CHRISTMAS HOLIDAY)</span></div>
+      <div class="title-sub"><span class="g-text g-cyan">WEEK ENDING THURSDAY &middot; DECEMBER 24, 2026 (4-SESSION HOLIDAY WEEK)</span></div>
       <div class="title-flow">INDEX &rarr; SECTOR &rarr; INDUSTRY &rarr; WATCHLIST &rarr; WEEK AHEAD</div>
-      <div class="source-badge">FINVIZ SECTOR LEADERSHIP &middot; BROAD ALL-CAP GROUPS (DEC 24 CLOSE) &middot; SUB-INDUSTRIES: ETF PROXIES</div>
+      <div class="mode-pills">
+        <span class="source-badge">FINVIZ BROAD ALL-CAP GROUPS &middot; DEC 18&rarr;24 CALENDAR-WEEK 1W</span>
+        <span class="mode-badge">DYNAMIC MODE: 4 LONG / 0 SHORT (MARKET GREEN)</span>
+      </div>
     </div>
 
     <div class="spx-box">
       <div class="spx-label">S&amp;P 500 &middot; THU DEC 24 CLOSE (FRI CLOSED)</div>
       <div class="spx-price"><span class="g-text g-spx-green">7,430.93</span></div>
-      <div class="spx-delta"><span class="g-text g-green">+52.49 (+0.71%) Thu</span> <span style="color:#64748b;">&middot;</span> <span class="g-text g-green">+1.78% wk</span> <span style="color:#64748b;">&middot;</span> <span class="g-text g-red">-5.0% vs ATH</span></div>
+      <div class="spx-delta">
+        <span class="g-text g-green">+52.49 (+0.71%) Thu</span>
+        <span style="color:#64748b;">&middot;</span>
+        <span class="g-text g-green">+1.78% wk (4 sess)</span>
+        <span style="color:#64748b;">&middot;</span>
+        <span class="g-text g-red">-4.96% vs ATH</span>
+      </div>
     </div>
   </header>
 
-  <!-- ROW 1: 4 MAJOR INDEXES + MARKET REGIME -->
-  <section class="index-strip" aria-label="Major Indexes and Market Regime">
+  <!-- ROW 1: 4-CARD INDEX STRIP (YM, ES, NQ, RTY — NO 5TH REGIME CARD) -->
+  <section class="index-strip" aria-label="Major U.S. Indexes">
+    
+    <div class="idx-card mixed-edge">
+      <div class="idx-id">
+        <span class="idx-sym"><span class="g-text g-silver">YM</span></span>
+        <span class="idx-name">Dow Jones &middot; 50,539.15</span>
+      </div>
+      <div class="idx-metrics">
+        <div class="metric-col"><div class="metric-lbl">1W</div><div class="metric-val"><span class="g-text g-green">+1.95%</span></div></div>
+        <div class="metric-col"><div class="metric-lbl">4W</div><div class="metric-val"><span class="g-text g-red">-0.46%</span></div></div>
+      </div>
+    </div>
+
+    <div class="idx-card green-edge">
+      <div class="idx-id">
+        <span class="idx-sym"><span class="g-text g-silver">ES</span></span>
+        <span class="idx-name">S&P 500 &middot; 7,430.93</span>
+      </div>
+      <div class="idx-metrics">
+        <div class="metric-col"><div class="metric-lbl">1W</div><div class="metric-val"><span class="g-text g-green">+1.78%</span></div></div>
+        <div class="metric-col"><div class="metric-lbl">4W</div><div class="metric-val"><span class="g-text g-green">+1.83%</span></div></div>
+      </div>
+    </div>
+
     <div class="idx-card green-edge">
       <div class="idx-id">
         <span class="idx-sym"><span class="g-text g-silver">NQ</span></span>
-        <span class="idx-name">Nasdaq-100</span>
+        <span class="idx-name">Nasdaq-100 &middot; 28,003.51</span>
       </div>
       <div class="idx-metrics">
         <div class="metric-col"><div class="metric-lbl">1W</div><div class="metric-val"><span class="g-text g-green">+0.64%</span></div></div>
@@ -343,57 +359,24 @@
     <div class="idx-card mixed-edge">
       <div class="idx-id">
         <span class="idx-sym"><span class="g-text g-silver">RTY</span></span>
-        <span class="idx-name">Russell 2000</span>
+        <span class="idx-name">Russell 2000 &middot; 2,701.40</span>
       </div>
       <div class="idx-metrics">
         <div class="metric-col"><div class="metric-lbl">1W</div><div class="metric-val"><span class="g-text g-green">+0.53%</span></div></div>
         <div class="metric-col"><div class="metric-lbl">4W</div><div class="metric-val"><span class="g-text g-red">-1.78%</span></div></div>
       </div>
     </div>
-
-    <div class="idx-card green-edge">
-      <div class="idx-id">
-        <span class="idx-sym"><span class="g-text g-silver">ES</span></span>
-        <span class="idx-name">S&amp;P 500</span>
-      </div>
-      <div class="idx-metrics">
-        <div class="metric-col"><div class="metric-lbl">1W</div><div class="metric-val"><span class="g-text g-green">+1.78%</span></div></div>
-        <div class="metric-col"><div class="metric-lbl">4W</div><div class="metric-val"><span class="g-text g-green">+1.83%</span></div></div>
-      </div>
-    </div>
-
-    <div class="idx-card mixed-edge">
-      <div class="idx-id">
-        <span class="idx-sym"><span class="g-text g-silver">YM</span></span>
-        <span class="idx-name">Dow Jones</span>
-      </div>
-      <div class="idx-metrics">
-        <div class="metric-col"><div class="metric-lbl">1W</div><div class="metric-val"><span class="g-text g-green">+1.95%</span></div></div>
-        <div class="metric-col"><div class="metric-lbl">4W</div><div class="metric-val"><span class="g-text g-red">-0.46%</span></div></div>
-      </div>
-    </div>
-
-    <div class="idx-card regime-bull">
-      <div class="regime-left">
-        <span class="regime-kicker">REGIME</span>
-        <span class="regime-title"><span class="g-text g-amber">BULLISH</span></span>
-      </div>
-      <div class="regime-notes">
-        <div>8 of 11 Finviz sectors 2/3+ grn &middot; 4 sectors 3/3 grn</div>
-        <div>SPX reclaimed 8, 21 &amp; 50 weekly EMAs &middot; VIX 14.82</div>
-      </div>
-    </div>
   </section>
 
-  <!-- ROW 2: 6-COLUMN FINVIZ SECTOR & INDUSTRY MATRIX -->
-  <section class="grid-6" aria-label="Finviz Sector Leadership and Featured Industry Breakdowns">
+  <!-- ROW 2: 5-COLUMN MATRIX (11 SECTORS + 4 LONG / 0 SHORT) -->
+  <section class="grid-5" aria-label="Finviz Sector Leadership and 4 Long Sector Cards">
 
     <!-- COL 1: ALL 11 LIVE FINVIZ SECTORS -->
     <article class="panel sectors-panel">
       <div>
         <div class="panel-head">
           <h3 class="panel-title"><span class="g-text g-cyan">Sector Leadership</span></h3>
-          <span class="panel-sub" style="margin:0;">long 2/3+ grn &middot; short 2/3+ red</span>
+          <span class="panel-sub" style="margin:0;">4L / 0S mode</span>
         </div>
         <div class="panel-sub">Finviz broad groups (Dec 24) &middot; COMB = 1W + 1M + 3M</div>
         <table class="data-tbl">
@@ -410,48 +393,53 @@
             </tr>
           </thead>
           <tbody>
+            
             <tr>
               <td class="bar-long">Utilities <span class="tag-pill tag-l">L1</span></td>
               <td class="pos">+3.08</td>
               <td class="pos">+2.16</td>
               <td class="pos">+10.05</td>
               <td class="pos">+15.29</td>
-              <td>6</td>
+              <td class="">6</td>
               <td>1 <span class="rk-fl">&mdash;</span></td>
               <td class="pos">3/3</td>
             </tr>
-            <tr>
-              <td class="bar-long">Real Estate <span class="tag-pill tag-l">L2</span></td>
+
+            <tr class="skipped-row">
+              <td class="bar-skip">Real Estate <span class="tag-pill tag-skip">SKIP</span></td>
               <td class="pos">+3.08</td>
               <td class="pos">+3.74</td>
               <td class="pos">+6.70</td>
               <td class="pos">+13.52</td>
-              <td>6</td>
+              <td class="">6</td>
               <td>2 <span class="rk-up">&#9650;4</span></td>
               <td class="pos">3/3</td>
             </tr>
+
             <tr>
-              <td class="bar-long">Cons Cyclical <span class="tag-pill tag-l">L3</span></td>
+              <td class="bar-long">Cons Cyclical <span class="tag-pill tag-l">L2</span></td>
               <td class="pos">+4.05</td>
               <td class="pos">+2.67</td>
               <td class="pos">+6.20</td>
               <td class="pos">+12.92</td>
-              <td>3</td>
+              <td class="">3</td>
               <td>3 <span class="rk-up">&#9650;1</span></td>
               <td class="pos">3/3</td>
             </tr>
+
             <tr>
-              <td class="bar-watch">Industrials</td>
+              <td class="bar-long">Industrials <span class="tag-pill tag-l">L3</span></td>
               <td class="pos">+3.43</td>
               <td class="pos">+8.17</td>
               <td class="pos">+0.37</td>
               <td class="pos">+11.97</td>
-              <td>4</td>
+              <td class="">4</td>
               <td>4 <span class="rk-up">&#9650;1</span></td>
               <td class="pos">3/3</td>
             </tr>
+
             <tr>
-              <td class="bar-neutral">Comm Services</td>
+              <td class="bar-long">Comm Services <span class="tag-pill tag-l">L4</span></td>
               <td class="pos">+5.44</td>
               <td class="pos">+10.57</td>
               <td class="neg">-5.05</td>
@@ -460,16 +448,18 @@
               <td>5 <span class="rk-up">&#9650;2</span></td>
               <td class="pos">2/3</td>
             </tr>
+
             <tr>
               <td class="bar-neutral">Cons Defensive</td>
               <td class="pos">+2.41</td>
               <td class="neg">-2.52</td>
               <td class="pos">+9.20</td>
               <td class="pos">+9.09</td>
-              <td>9</td>
+              <td class="">9</td>
               <td>6 <span class="rk-dn">&#9660;4</span></td>
               <td class="pos">2/3</td>
             </tr>
+
             <tr>
               <td class="bar-neutral">Energy</td>
               <td class="pos">+5.87</td>
@@ -480,38 +470,42 @@
               <td>7 <span class="rk-up">&#9650;2</span></td>
               <td class="pos">2/3</td>
             </tr>
+
             <tr>
               <td class="bar-neutral">Healthcare</td>
               <td class="pos">+1.87</td>
               <td class="neg">-0.56</td>
               <td class="pos">+6.16</td>
               <td class="pos">+7.47</td>
-              <td>10</td>
+              <td class="">10</td>
               <td>8 <span class="rk-dn">&#9660;5</span></td>
               <td class="pos">2/3</td>
             </tr>
+
             <tr>
-              <td class="bar-short">Financial <span class="tag-pill tag-s">S1</span></td>
+              <td class="bar-neutral">Financial</td>
               <td class="pos">+3.38</td>
               <td class="neg">-0.68</td>
               <td class="neg">-2.76</td>
               <td class="neg">-0.06</td>
-              <td>5</td>
+              <td class="">5</td>
               <td>9 <span class="rk-up">&#9650;1</span></td>
               <td class="amb">1/3</td>
             </tr>
+
             <tr>
               <td class="bar-neutral">Basic Materials</td>
               <td class="pos">+2.78</td>
               <td class="pos">+3.74</td>
               <td class="neg">-9.97</td>
               <td class="neg">-3.45</td>
-              <td>8</td>
+              <td class="">8</td>
               <td>10 <span class="rk-up">&#9650;1</span></td>
               <td class="pos">2/3</td>
             </tr>
+
             <tr>
-              <td class="bar-short">Technology <span class="tag-pill tag-s">S2*</span></td>
+              <td class="bar-neutral">Technology</td>
               <td class="pos">+1.75</td>
               <td class="pos">+6.58</td>
               <td class="neg">-14.20</td>
@@ -524,327 +518,354 @@
         </table>
       </div>
       <div class="sector-footnote">
-        <strong>Finviz Broad Groups (Dec 24):</strong> All 11 sectors rose on 1W; <strong>4 of 11</strong> hit 3/3 green led by <strong>L1 Utilities (+15.29)</strong>, <strong>L2 Real Estate (+13.52)</strong> &amp; <strong>L3 Cons Cyclical (+12.92)</strong> (Industrials 3/3 is #4). Only <strong>Financial (S1)</strong> passes 2/3 red; <strong>Technology (S2*, -5.87)</strong> is #11 COMB &amp; #11 1W (semis 2/3 red).
+        <strong>Real Estate (#2, +13.52, 3/3 grn)</strong> passed the screen but is <strong>skipped off the board by choice</strong>. All 11 sectors finished green on 1W, so <strong>4 Long / 0 Short</strong> mode applies (no Short panels). Only Financial (1/3 grn) failed 2/3 green; Tech (#11 COMB) bounced +1.75% 1W / +6.58% 1M.
       </div>
     </article>
 
-    <!-- COL 2: LONG 1 - UTILITIES -->
+    <!-- COL 2: L1 UTILITIES -->
     <article class="panel long-panel">
       <div>
         <div class="panel-head">
-          <h3 class="panel-title"><span class="g-text g-green">Long 1 &middot; Utilities</span></h3>
+          <h3 class="panel-title"><span class="g-text g-green">L1 &middot; Utilities</span></h3>
           <span class="panel-score"><span class="g-text g-green">+15.29</span></span>
         </div>
-        <div class="panel-sub">+3.08 / +2.16 / +10.05 &middot; Comp #1 (3/3 grn)</div>
-        <table class="data-tbl">
-          <thead>
-            <tr><th>INDUSTRY PROXY</th><th>1W</th><th>1M</th><th>3M</th></tr>
-          </thead>
-          <tbody>
-            <tr><td class="bar-long">Reg Electric (XLU)</td><td class="pos">+1.68</td><td class="pos">+0.67</td><td class="pos">+11.00</td></tr>
-            <tr><td class="bar-long">Water Util (PHO)</td><td class="pos">+1.01</td><td class="neg">-0.78</td><td class="pos">+11.57</td></tr>
-            <tr><td class="bar-long">Clean/Renew (ICLN)</td><td class="pos">+0.40</td><td class="pos">+6.33</td><td class="neg">-11.90</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="callout-pill green-pill">
-        <span class="callout-tag pos">LEADER</span>3 of 3 ETF groups pass 2/3+ &middot; Holds #1 at +15.29
-      </div>
-    </article>
-
-    <!-- COL 3: LONG 2 - REAL ESTATE -->
-    <article class="panel long-panel">
-      <div>
-        <div class="panel-head">
-          <h3 class="panel-title"><span class="g-text g-green">Long 2 &middot; Real Est.</span></h3>
-          <span class="panel-score"><span class="g-text g-green">+13.52</span></span>
+        <div class="panel-sub">+3.08 / +2.16 / +10.05 &middot; Rank #1 (3/3 grn)</div>
+        <div class="sub-list">
+          <div class="sub-item">
+            <div class="sub-name">Regulated Electric <span class="sub-tag">LIQUID</span></div>
+            <div class="sub-meta">Core defensive rate-sensitive leaders with deep weekly chains.</div>
+          </div>
+          <div class="sub-item">
+            <div class="sub-name">Independent Power <span class="sub-tag">CATALYST</span></div>
+            <div class="sub-meta">Nuclear / baseload power bid tied to AI hyperscaler contracts.</div>
+          </div>
+          <div class="sub-item">
+            <div class="sub-name">Regulated Water <span class="sub-tag">LIQUID</span></div>
+            <div class="sub-meta">Steady uptrend leader above rising moving averages.</div>
+          </div>
+          <div class="sub-item filtered">
+            <div class="sub-name">Renewable Energy <span class="sub-tag">FILTERED</span></div>
+            <div class="sub-meta">Skipped: thin option chains &amp; wide bid-ask spreads.</div>
+          </div>
         </div>
-        <div class="panel-sub">+3.08 / +3.74 / +6.70 &middot; Comp #2 (3/3 grn)</div>
-        <table class="data-tbl">
-          <thead>
-            <tr><th>INDUSTRY PROXY</th><th>1W</th><th>1M</th><th>3M</th></tr>
-          </thead>
-          <tbody>
-            <tr><td class="bar-long">Broad REITs (VNQ)</td><td class="pos">+2.17</td><td class="pos">+3.44</td><td class="pos">+7.54</td></tr>
-            <tr><td class="bar-long">US Real Est (IYR)</td><td class="pos">+3.12</td><td class="pos">+3.43</td><td class="pos">+7.34</td></tr>
-            <tr><td class="bar-long">Data/Infra (SRVR)</td><td class="pos">+1.38</td><td class="pos">+10.07</td><td class="neg">-1.44</td></tr>
-          </tbody>
-        </table>
       </div>
-      <div class="callout-pill green-pill">
-        <span class="callout-tag pos">BREAKOUT</span>3 of 3 pass &middot; Jumped 4 spots to #2 (3/3 grn)
+      <div>
+        <div class="catalyst-note">
+          <strong>Catalyst / Don't Chase:</strong> <strong>VST / Amazon (Dec 21)</strong> 20-yr Beaver Valley nuclear PPA + 960 MW Xe-100 SMR plan lifted VST &amp; CEG. Wait for pullbacks to support—don't chase vertical gap spikes into Wed FOMC Minutes (2:00 PM ET).
+        </div>
+        <div class="callout-pill green-pill">
+          <span class="callout-tag pos">LEADER</span>#1 COMB (+15.29) &middot; 3/3 grn &middot; Favor dips
+        </div>
       </div>
     </article>
 
-    <!-- COL 4: LONG 3 - CONSUMER CYCLICAL -->
+    <!-- COL 3: L2 CONSUMER CYCLICAL -->
     <article class="panel long-panel">
       <div>
         <div class="panel-head">
-          <h3 class="panel-title"><span class="g-text g-green">Long 3 &middot; Cons Cyc</span></h3>
+          <h3 class="panel-title"><span class="g-text g-green">L2 &middot; Cons Cyclical</span></h3>
           <span class="panel-score"><span class="g-text g-green">+12.92</span></span>
         </div>
-        <div class="panel-sub">+4.05 / +2.67 / +6.20 &middot; Comp #3 (3/3 grn)</div>
-        <table class="data-tbl">
-          <thead>
-            <tr><th>INDUSTRY PROXY</th><th>1W</th><th>1M</th><th>3M</th></tr>
-          </thead>
-          <tbody>
-            <tr><td class="bar-long">Leisure/Din (PEJ)</td><td class="pos">+2.11</td><td class="pos">+3.50</td><td class="pos">+12.16</td></tr>
-            <tr><td class="bar-watch">Broad Retail (XRT)</td><td class="neg">-1.28</td><td class="neg">-5.37</td><td class="pos">+3.39</td></tr>
-            <tr class="fail"><td class="bar-neutral">Homebuild (XHB)</td><td class="neg">-0.11</td><td class="neg">-5.39</td><td class="neg">-1.01</td></tr>
-          </tbody>
-        </table>
+        <div class="panel-sub">+4.05 / +2.67 / +6.20 &middot; Rank #3 (#2 Long)</div>
+        <div class="sub-list">
+          <div class="sub-item">
+            <div class="sub-name">Internet &amp; Auto Retail <span class="sub-tag">LIQUID</span></div>
+            <div class="sub-meta">High-beta holiday &amp; e-commerce momentum with tight spreads.</div>
+          </div>
+          <div class="sub-item">
+            <div class="sub-name">Off-Price &amp; Apparel <span class="sub-tag">LIQUID</span></div>
+            <div class="sub-meta">Value-retail share gainers holding near highs into year-end.</div>
+          </div>
+          <div class="sub-item">
+            <div class="sub-name">Restaurants &amp; Travel <span class="sub-tag">LIQUID</span></div>
+            <div class="sub-meta">Institutional pullback buyers defending key daily EMAs.</div>
+          </div>
+        </div>
       </div>
-      <div class="callout-pill amber-pill">
-        <span class="callout-tag amb">SELECTIVE</span>PEJ (3/3 grn) leads &middot; Retail &amp; Homebuilders lag
+      <div>
+        <div class="catalyst-note">
+          <strong>Catalyst / Don't Chase:</strong> AMZN ($273.24, +5.3% 7D) leads Broadline Retail alongside CVNA. Watch thin year-end liquidity; avoid chasing stretched intraday breakouts after 4 consecutive green sessions.
+        </div>
+        <div class="callout-pill green-pill">
+          <span class="callout-tag pos">ACTIVE</span>3/3 grn &middot; Strongest 1W of top-3 3/3 group
+        </div>
       </div>
     </article>
 
-    <!-- COL 5: SHORT 1 - FINANCIAL -->
-    <article class="panel short-panel">
+    <!-- COL 4: L3 INDUSTRIALS -->
+    <article class="panel long-panel">
       <div>
         <div class="panel-head">
-          <h3 class="panel-title"><span class="g-text g-red">Short 1 &middot; Financial</span></h3>
-          <span class="panel-score"><span class="g-text g-red">-0.06</span></span>
+          <h3 class="panel-title"><span class="g-text g-green">L3 &middot; Industrials</span></h3>
+          <span class="panel-score"><span class="g-text g-green">+11.97</span></span>
         </div>
-        <div class="panel-sub">+3.38 / -0.68 / -2.76 &middot; Comp #9 (2/3 red)</div>
-        <table class="data-tbl">
-          <thead>
-            <tr><th>INDUSTRY PROXY</th><th>1W</th><th>1M</th><th>3M</th></tr>
-          </thead>
-          <tbody>
-            <tr><td class="bar-short">Reg Banks (KRE)</td><td class="pos">+0.57</td><td class="neg">-11.78</td><td class="neg">-13.25</td></tr>
-            <tr><td class="bar-short">Large Banks (KBE)</td><td class="pos">+0.86</td><td class="neg">-9.91</td><td class="neg">-11.20</td></tr>
-            <tr class="fail"><td class="bar-neutral">Insurance (KIE)</td><td class="pos">+2.12</td><td class="neg">-5.17</td><td class="pos">+3.90</td></tr>
-          </tbody>
-        </table>
+        <div class="panel-sub">+3.43 / +8.17 / +0.37 &middot; Rank #4 (#3 Long)</div>
+        <div class="sub-list">
+          <div class="sub-item">
+            <div class="sub-name">Aerospace &amp; Defense <span class="sub-tag">LIQUID</span></div>
+            <div class="sub-meta">Strongest institutional option flow inside Industrials (GE $360.12).</div>
+          </div>
+          <div class="sub-item">
+            <div class="sub-name">Heavy Machinery <span class="sub-tag">LIQUID</span></div>
+            <div class="sub-meta">Capex &amp; infrastructure leaders rebounding sharply off Dec lows.</div>
+          </div>
+          <div class="sub-item">
+            <div class="sub-name">Railroads &amp; Freight <span class="sub-tag">LIQUID</span></div>
+            <div class="sub-meta">Liquid transports confirming Dow (+1.95% 1W) leadership.</div>
+          </div>
+          <div class="sub-item filtered">
+            <div class="sub-name">Consult / Metal / Rental <span class="sub-tag">FILTERED</span></div>
+            <div class="sub-meta">Skipped: Consulting, Metal Fab &amp; Rental/Leasing lack liquid options.</div>
+          </div>
+        </div>
       </div>
-      <div class="callout-pill red-pill">
-        <span class="callout-tag neg">BROKEN</span>2 of 3 pass short &middot; Sole 2/3-red sector (KRE -13.3% 3M)
+      <div>
+        <div class="catalyst-note">
+          <strong>Catalyst / Don't Chase:</strong> Strong +8.17% 1M thrust lifts Industrials to 3/3 green, but 3M is barely positive (+0.37%). Don't chase 1M extensions—let BA, GE &amp; CAT retest broken resistance as support first.
+        </div>
+        <div class="callout-pill green-pill">
+          <span class="callout-tag pos">ROTATION</span>3/3 grn &middot; +8.17% 1M momentum surge
+        </div>
       </div>
     </article>
 
-    <!-- COL 6: SHORT 2* - TECHNOLOGY -->
-    <article class="panel short-panel">
+    <!-- COL 5: L4 COMMUNICATION SERVICES -->
+    <article class="panel long-panel">
       <div>
         <div class="panel-head">
-          <h3 class="panel-title"><span class="g-text g-red">Short 2* &middot; Tech</span></h3>
-          <span class="panel-score"><span class="g-text g-red">-5.87</span></span>
+          <h3 class="panel-title"><span class="g-text g-green">L4 &middot; Comm Services</span></h3>
+          <span class="panel-score"><span class="g-text g-green">+10.96</span></span>
         </div>
-        <div class="panel-sub">+1.75 / +6.58 / -14.20 &middot; Comp #11 (1/3 red*)</div>
-        <table class="data-tbl">
-          <thead>
-            <tr><th>INDUSTRY PROXY</th><th>1W</th><th>1M</th><th>3M</th></tr>
-          </thead>
-          <tbody>
-            <tr><td class="bar-short">Semis (SMH)</td><td class="neg">-4.67</td><td class="pos">+5.13</td><td class="neg">-25.29</td></tr>
-            <tr><td class="bar-watch">Software (IGV)</td><td class="pos">+0.42</td><td class="pos">+9.98</td><td class="neg">-2.13</td></tr>
-            <tr class="fail"><td class="bar-neutral">Cybersec (CIBR)</td><td class="pos">+2.44</td><td class="pos">+26.32</td><td class="pos">+15.52</td></tr>
-          </tbody>
-        </table>
+        <div class="panel-sub">+5.44 / +10.57 / -5.05 &middot; Rank #5 (#4 Long)</div>
+        <div class="sub-list">
+          <div class="sub-item">
+            <div class="sub-name">Internet Content &amp; Info <span class="sub-tag">LIQUID</span></div>
+            <div class="sub-meta">Mega-cap ad/streaming rebound driving #1 1M sector gain (+10.57%).</div>
+          </div>
+          <div class="sub-item">
+            <div class="sub-name">Telecom Services <span class="sub-tag">LIQUID</span></div>
+            <div class="sub-meta">TMUS (+8.3% 7D) leading defensive telecom bid with liquid chains.</div>
+          </div>
+          <div class="sub-item">
+            <div class="sub-name">Entertainment &amp; Media <span class="sub-tag">LIQUID</span></div>
+            <div class="sub-meta">Streaming &amp; media names stabilizing above 21-day support.</div>
+          </div>
+        </div>
       </div>
-      <div class="callout-pill amber-pill">
-        <span class="callout-tag amb">BOUNCE TEST</span>SMH passes 2/3 red (-4.7% 1W / -25.3% 3M) &middot; Avoid CIBR
+      <div>
+        <div class="catalyst-note">
+          <strong>Catalyst / Don't Chase:</strong> Led S&amp;P 500 on Dec 24 (+1.20%; NFLX +7.1% 7D, META $730.22, GOOGL $289.42), yet 3M remains <strong>-5.05%</strong>. Treat as a 2/3-green bounce leader—wait for higher-low confirmation before adding size.
+        </div>
+        <div class="callout-pill green-pill">
+          <span class="callout-tag pos">REBOUND</span>2/3 grn &middot; #1 1M (+10.57%) / #2 1W (+5.44%)
+        </div>
       </div>
     </article>
+
   </section>
 
-  <!-- ROW 3: HOW TO USE + CANDIDATE TICKER PILLS -->
-  <section class="grid-6" aria-label="How To Use This Board and Watchlist Candidates">
+  <!-- ROW 3: HOW TO USE + LIQUID OPTIONABLE WATCHLIST PILLS -->
+  <section class="grid-5" aria-label="How To Use and Liquid Optionable Watchlist Candidates">
 
-    <!-- COL 1: HOW TO USE -->
+    <!-- HOW TO USE -->
     <article class="panel guide-panel">
       <div>
         <div class="panel-head">
-          <h3 class="panel-title"><span class="g-text g-cyan">How To Use This Board</span></h3>
+          <h3 class="panel-title"><span class="g-text g-green">How To Use</span></h3>
+          <span class="panel-sub" style="margin:0;">Top-Down Workflow</span>
         </div>
         <div class="guide-copy">
-          <p><strong>BULLISH Protocol:</strong> SPX reclaimed all 3 weekly EMAs (50/8/21) and 8 of 11 Finviz sectors pass 2/3+ green. Favor Long pullbacks in L1&ndash;L3 (all 3/3 green) over pressing aggressive shorts; keep shorts tactical on bounces in KRE/SMH.</p>
-          <div class="warn-legend">
-            <span class="pill pill-warn" style="flex-shrink:0;">&#9888; CLEAN</span>
-            <span>Zero S&amp;P 500 or Nasdaq-100 earnings Dec 28&ndash;Jan 1. All 15 candidates are earnings-clean.</span>
+          <div><strong>1. Exact 1W Math:</strong> 1W index returns measure strictly <strong>Dec 18 close &rarr; Dec 24 close</strong> (4 sessions for Christmas week).</div>
+          <div><strong>2. 4L / 0S Market Green:</strong> Broad rally (all 11 Finviz sectors up 1W, SPX reclaimed 8/21/50 weekly EMAs, VIX 14.82) puts the board in <strong>4 Long / 0 Short</strong> mode. Real Estate is skipped by choice.</div>
+          <div><strong>3. Option Liquidity First:</strong> Every pill below carries an active, tight option chain. Thin groups (Renewable, Consulting, Metal Fab, Rental/Leasing) are excluded.</div>
+        </div>
+      </div>
+      <div class="warn-legend" style="margin-top:8px;">
+        <span style="color:#fde047; font-size:14px; line-height:1;">&#9888;</span>
+        <div><strong style="color:#fde047;">Earnings Flag:</strong> Zero S&amp;P 500 or Nasdaq-100 earnings are scheduled for Dec 28&ndash;Jan 1. All candidate pills below are <strong>earnings-clean</strong>.</div>
+      </div>
+    </article>
+
+    <!-- L1 UTILITIES PILLS -->
+    <article class="panel long-panel">
+      <div>
+        <div class="panel-head">
+          <h3 class="panel-title"><span class="g-text g-green">L1 &middot; Utilities Pills</span></h3>
+          <span class="panel-sub" style="margin:0;">Optionable Only</span>
+        </div>
+        <div class="ticker-group">
+          <div class="tg-head"><span class="tg-name">Regulated Electric</span><span class="tg-stats">Core</span></div>
+          <div class="pills">
+            <span class="pill">NEE</span>
+            <span class="pill">SO</span>
+            <span class="pill">DUK</span>
+            <span class="pill">AEP</span>
           </div>
-          <p><strong>Holiday Liquidity:</strong> Thin year-end tape into Thu Dec 31 (full equity close 4:00 PM ET) and Fri Jan 1 New Year's Day closure. Watch Wed 2:00 PM ET FOMC Minutes for rate swings.</p>
-        </div>
-      </div>
-    </article>
-
-    <!-- COL 2: UTILITIES TICKERS -->
-    <article class="panel long-panel">
-      <div>
-        <div class="panel-head"><h3 class="panel-title"><span class="g-text g-green">Long 1 &middot; Utilities</span></h3></div>
-        <div class="ticker-group">
-          <div class="tg-head"><span class="tg-name">Reg Electric (XLU)</span><span class="tg-stats">+1.68 / +0.67 / +11.00</span></div>
-          <div class="pills"><span class="pill pill-long">NEE</span><span class="pill pill-long">SO</span><span class="pill pill-long">DUK</span><span class="pill pill-long">AEP</span></div>
         </div>
         <div class="ticker-group">
-          <div class="tg-head"><span class="tg-name">Water Util (PHO)</span><span class="tg-stats">+1.01 / -0.78 / +11.57</span></div>
-          <div class="pills"><span class="pill pill-long">AWK</span><span class="pill pill-long">WTRG</span><span class="pill pill-long">XYL</span><span class="pill pill-long">ATO</span></div>
+          <div class="tg-head"><span class="tg-name">Power / Nuclear</span><span class="tg-stats">AMZN Catalyst</span></div>
+          <div class="pills">
+            <span class="pill">VST</span>
+            <span class="pill">CEG</span>
+            <span class="pill">NRG</span>
+          </div>
         </div>
         <div class="ticker-group">
-          <div class="tg-head"><span class="tg-name">Clean &amp; Power</span><span class="tg-stats">+0.40 / +6.33 / -11.90</span></div>
-          <div class="pills"><span class="pill pill-long">CEG</span><span class="pill pill-long">VST</span><span class="pill pill-long">FSLR</span><span class="pill pill-long">WEC</span></div>
-        </div>
-      </div>
-    </article>
-
-    <!-- COL 3: REAL ESTATE TICKERS -->
-    <article class="panel long-panel">
-      <div>
-        <div class="panel-head"><h3 class="panel-title"><span class="g-text g-green">Long 2 &middot; Real Est.</span></h3></div>
-        <div class="ticker-group">
-          <div class="tg-head"><span class="tg-name">Healthcare &amp; Retail</span><span class="tg-stats">+2.17 / +3.44 / +7.54</span></div>
-          <div class="pills"><span class="pill pill-long">WELL</span><span class="pill pill-long">O</span><span class="pill pill-long">SPG</span><span class="pill pill-long">VTR</span></div>
-        </div>
-        <div class="ticker-group">
-          <div class="tg-head"><span class="tg-name">Industrial &amp; Storage</span><span class="tg-stats">+3.12 / +3.43 / +7.34</span></div>
-          <div class="pills"><span class="pill pill-long">PLD</span><span class="pill pill-long">PSA</span><span class="pill pill-long">EXR</span><span class="pill pill-long">FRT</span></div>
-        </div>
-        <div class="ticker-group">
-          <div class="tg-head"><span class="tg-name">Data &amp; Infra (SRVR)</span><span class="tg-stats">+1.38 / +10.07 / -1.44</span></div>
-          <div class="pills"><span class="pill pill-long">AMT</span><span class="pill pill-long">EQIX</span><span class="pill pill-long">DLR</span><span class="pill pill-long">SBAC</span></div>
-        </div>
-      </div>
-    </article>
-
-    <!-- COL 4: CONSUMER CYCLICAL TICKERS -->
-    <article class="panel long-panel">
-      <div>
-        <div class="panel-head"><h3 class="panel-title"><span class="g-text g-green">Long 3 &middot; Cons Cyc</span></h3></div>
-        <div class="ticker-group">
-          <div class="tg-head"><span class="tg-name">Restaurants (PEJ)</span><span class="tg-stats">+2.11 / +3.50 / +12.16</span></div>
-          <div class="pills"><span class="pill pill-long">DRI</span><span class="pill pill-long">MCD</span><span class="pill pill-long">CMG</span><span class="pill pill-long">MAR</span></div>
-        </div>
-        <div class="ticker-group">
-          <div class="tg-head"><span class="tg-name">Off-Price &amp; Retail</span><span class="tg-stats">-1.28 / -5.37 / +3.39</span></div>
-          <div class="pills"><span class="pill pill-long">TJX</span><span class="pill pill-long">ROST</span><span class="pill pill-long">AMZN</span><span class="pill pill-long">HD</span></div>
-        </div>
-        <div class="ticker-group">
-          <div class="tg-head"><span class="tg-name">Homebuilders</span><span class="tg-stats">-0.11 / -5.39 / -1.01</span></div>
-          <div class="pills"><span class="pill pill-long">DHI</span><span class="pill pill-long">LEN</span><span class="pill pill-long">PHM</span><span class="pill pill-long">LOW</span></div>
-        </div>
-      </div>
-    </article>
-
-    <!-- COL 5: FINANCIAL TICKERS -->
-    <article class="panel short-panel">
-      <div>
-        <div class="panel-head"><h3 class="panel-title"><span class="g-text g-red">Short 1 &middot; Financial</span></h3></div>
-        <div class="ticker-group">
-          <div class="tg-head"><span class="tg-name">Regional Banks</span><span class="tg-stats">+0.57 / -11.78 / -13.25</span></div>
-          <div class="pills"><span class="pill pill-short">KEY</span><span class="pill pill-short">CFG</span><span class="pill pill-short">FITB</span><span class="pill pill-short">RF</span></div>
-        </div>
-        <div class="ticker-group">
-          <div class="tg-head"><span class="tg-name">Large Banks (KBE)</span><span class="tg-stats">+0.86 / -9.91 / -11.20</span></div>
-          <div class="pills"><span class="pill pill-short">BAC</span><span class="pill pill-short">USB</span><span class="pill pill-short">TFC</span><span class="pill pill-short">HBAN</span></div>
-        </div>
-        <div class="ticker-group">
-          <div class="tg-head"><span class="tg-name">Insurance (Laggards)</span><span class="tg-stats">+2.12 / -5.17 / +3.90</span></div>
-          <div class="pills"><span class="pill pill-short">ALL</span><span class="pill pill-short">TRV</span><span class="pill pill-short">PRU</span><span class="pill pill-short">MET</span></div>
-        </div>
-      </div>
-    </article>
-
-    <!-- COL 6: TECHNOLOGY TICKERS -->
-    <article class="panel short-panel">
-      <div>
-        <div class="panel-head"><h3 class="panel-title"><span class="g-text g-red">Short 2* &middot; Tech</span></h3></div>
-        <div class="ticker-group">
-          <div class="tg-head"><span class="tg-name">Semis (SMH 2/3 red)</span><span class="tg-stats">-4.67 / +5.13 / -25.29</span></div>
-          <div class="pills"><span class="pill pill-short">NVDA</span><span class="pill pill-short">LRCX</span><span class="pill pill-short">AMD</span><span class="pill pill-short">AMAT</span></div>
-        </div>
-        <div class="ticker-group">
-          <div class="tg-head"><span class="tg-name">Semi Equip &amp; AI HW</span><span class="tg-stats">SOX -0.90% Thu</span></div>
-          <div class="pills"><span class="pill pill-short">KLAC</span><span class="pill pill-short">MU</span><span class="pill pill-short">SMCI</span><span class="pill pill-short">INTC</span></div>
-        </div>
-        <div class="ticker-group">
-          <div class="tg-head"><span class="tg-name">Software (Selective)</span><span class="tg-stats">+0.42 / +9.98 / -2.13</span></div>
-          <div class="pills"><span class="pill pill-short">ORCL</span><span class="pill pill-short">CRM</span><span class="pill pill-short">ADBE</span><span class="pill pill-short">NOW</span></div>
-        </div>
-      </div>
-    </article>
-  </section>
-
-  <!-- ROW 4: MARKET NOTES, LEVELS & ROTATION -->
-  <section class="intel-strip" aria-label="Weekly Price Action, Key Levels, and Rotation">
-    <article class="intel-card">
-      <h3 class="intel-title"><span class="g-text g-cyan">Second Straight Winning Week &middot; Back Within 5% of ATH</span></h3>
-      <div class="intel-copy">
-        <p>In a quiet Christmas Eve half-day session, SPX climbed <strong>+52.49 (+0.71%)</strong> to <strong>7,430.93 (+1.78% wk)</strong>, extending its winning streak to two weeks and pulling back within <strong>4.96%</strong> of its Oct 6 ATH (7,818.93). VIX cooled <strong>-5.48%</strong> to <strong>14.82</strong>.</p>
-        <p><strong>Dow (+1.95% wk to 50,539.15)</strong> led weekly gains as yields steadied and oil dipped, while <strong>NDX (+0.64% wk)</strong> and <strong>RUT (+0.53% wk)</strong> posted modest advances despite PHLX Semis falling <strong>-0.90%</strong> Thursday.</p>
-      </div>
-    </article>
-
-    <article class="intel-card">
-      <h3 class="intel-title"><span class="g-text g-amber">Levels for Next Week &middot; SPX Weekly EMA Ladder</span></h3>
-      <div class="intel-copy">
-        <p>SPX reclaimed both its <strong>8 EMA (~7,337)</strong> and <strong>21 EMA (~7,415)</strong> on Dec 24, restoring a bullish EMA stack above the <strong>50 EMA (~7,247)</strong>. Holding <strong>7,415</strong> opens a push toward <strong>7,550 / 7,819 ATH</strong>; losing 7,337 puts 7,247 back in play.</p>
-        <div class="ema-ladder">
-          <div class="ema-grid">
-            <div class="ema-chip ema-res"><span class="neg">Oct ATH</span><span>7,818.93</span></div>
-            <div class="ema-chip ema-cur"><span class="amb">Thu Close</span><span>7,430.93</span></div>
-            <div class="ema-chip ema-sup"><span class="pos">21 EMA</span><span>7,415.27</span></div>
-            <div class="ema-chip ema-sup"><span class="pos">8 EMA</span><span>7,336.68</span></div>
-            <div class="ema-chip ema-sup"><span class="pos">50 EMA</span><span>7,247.22</span></div>
-            <div class="ema-chip ema-sup"><span class="pos">Dec Low</span><span>6,893.46</span></div>
+          <div class="tg-head"><span class="tg-name">Regulated Water</span><span class="tg-stats">Steady</span></div>
+          <div class="pills">
+            <span class="pill">AWK</span>
           </div>
         </div>
       </div>
+      <div class="pill-note">Skipped: Renewable Energy (thin chains)</div>
     </article>
 
-    <article class="intel-card">
-      <h3 class="intel-title"><span class="g-text g-cyan">Broad 3/3 Rotation &middot; Rate-Sensitive Leaders vs. Banks &amp; Semis</span></h3>
-      <div class="intel-copy">
-        <p><strong>Finviz 3/3 Leadership:</strong> Stabilizing Treasury yields fueled a surge across rate-sensitive sectors&mdash;<strong>Utilities (#1, +15.29)</strong>, <strong>Real Estate (#2, +13.52, up 4 spots)</strong>, <strong>Cons Cyclical (#3, +12.92)</strong>, and <strong>Industrials (#4, +11.97)</strong> all turned 3/3 green.</p>
-        <p><strong>Short Focus (Banks &amp; Semis):</strong> <strong>Financial (S1, -0.06)</strong> is the sole 2/3-red sector (KRE -11.8% 1M / -13.3% 3M). <strong>Technology (S2*, -5.87)</strong> fell 3 spots to #11 COMB as <strong>SMH (-4.67% 1W / -25.29% 3M)</strong> rolled over while <strong>CIBR (+15.5% 3M)</strong> diverged higher.</p>
+    <!-- L2 CONSUMER CYCLICAL PILLS -->
+    <article class="panel long-panel">
+      <div>
+        <div class="panel-head">
+          <h3 class="panel-title"><span class="g-text g-green">L2 &middot; Cons Cyc Pills</span></h3>
+          <span class="panel-sub" style="margin:0;">Optionable Only</span>
+        </div>
+        <div class="ticker-group">
+          <div class="tg-head"><span class="tg-name">Internet &amp; Auto Retail</span><span class="tg-stats">Beta Leaders</span></div>
+          <div class="pills">
+            <span class="pill">AMZN</span>
+            <span class="pill">CVNA</span>
+            <span class="pill">TSLA</span>
+          </div>
+        </div>
+        <div class="ticker-group">
+          <div class="tg-head"><span class="tg-name">Off-Price &amp; Apparel</span><span class="tg-stats">High RS</span></div>
+          <div class="pills">
+            <span class="pill">TJX</span>
+            <span class="pill">ROST</span>
+            <span class="pill">LULU</span>
+          </div>
+        </div>
+        <div class="ticker-group">
+          <div class="tg-head"><span class="tg-name">Restaurants</span><span class="tg-stats">Pullback</span></div>
+          <div class="pills">
+            <span class="pill">MCD</span>
+            <span class="pill">DRI</span>
+            <span class="pill">SBUX</span>
+          </div>
+        </div>
       </div>
+      <div class="pill-note">AMZN $273.24 (+5.3% 7D) &middot; TSLA $394.02</div>
     </article>
+
+    <!-- L3 INDUSTRIALS PILLS -->
+    <article class="panel long-panel">
+      <div>
+        <div class="panel-head">
+          <h3 class="panel-title"><span class="g-text g-green">L3 &middot; Industrials Pills</span></h3>
+          <span class="panel-sub" style="margin:0;">Optionable Only</span>
+        </div>
+        <div class="ticker-group">
+          <div class="tg-head"><span class="tg-name">Aerospace &amp; Defense</span><span class="tg-stats">Top Flow</span></div>
+          <div class="pills">
+            <span class="pill">GE</span>
+            <span class="pill">BA</span>
+            <span class="pill">LMT</span>
+            <span class="pill">RTX</span>
+          </div>
+        </div>
+        <div class="ticker-group">
+          <div class="tg-head"><span class="tg-name">Heavy Machinery</span><span class="tg-stats">Capex</span></div>
+          <div class="pills">
+            <span class="pill">CAT</span>
+            <span class="pill">DE</span>
+          </div>
+        </div>
+        <div class="ticker-group">
+          <div class="tg-head"><span class="tg-name">Railroads &amp; Freight</span><span class="tg-stats">Transports</span></div>
+          <div class="pills">
+            <span class="pill">UNP</span>
+            <span class="pill">FDX</span>
+            <span class="pill">UPS</span>
+          </div>
+        </div>
+      </div>
+      <div class="pill-note">Skipped: Consult, Metal Fab, Rental/Leasing</div>
+    </article>
+
+    <!-- L4 COMM SERVICES PILLS -->
+    <article class="panel long-panel">
+      <div>
+        <div class="panel-head">
+          <h3 class="panel-title"><span class="g-text g-green">L4 &middot; Comm Svcs Pills</span></h3>
+          <span class="panel-sub" style="margin:0;">Optionable Only</span>
+        </div>
+        <div class="ticker-group">
+          <div class="tg-head"><span class="tg-name">Internet Content</span><span class="tg-stats">Mega-Cap</span></div>
+          <div class="pills">
+            <span class="pill">META</span>
+            <span class="pill">GOOGL</span>
+            <span class="pill">NFLX</span>
+          </div>
+        </div>
+        <div class="ticker-group">
+          <div class="tg-head"><span class="tg-name">Telecom Services</span><span class="tg-stats">Momentum</span></div>
+          <div class="pills">
+            <span class="pill">TMUS</span>
+            <span class="pill">VZ</span>
+            <span class="pill">T</span>
+          </div>
+        </div>
+        <div class="ticker-group">
+          <div class="tg-head"><span class="tg-name">Media &amp; Entertainment</span><span class="tg-stats">Liquid</span></div>
+          <div class="pills">
+            <span class="pill">DIS</span>
+            <span class="pill">SPOT</span>
+          </div>
+        </div>
+      </div>
+      <div class="pill-note">META $730.22 &middot; GOOGL $289.42 &middot; NFLX $64.75</div>
+    </article>
+
   </section>
 
-  <!-- ROW 5: WEEK AHEAD (DEC 28, 2026 - JAN 1, 2027) -->
-  <section class="week-ahead" aria-label="Week Ahead Economic and Earnings Calendar">
+  <!-- ROW 4: WEEK AHEAD 5-DAY STRIP (DEC 28 – JAN 1) -->
+  <section class="week-ahead" aria-label="Week Ahead Calendar December 28 to January 1">
     <div class="day-card">
       <div class="day-title"><span class="g-text g-cyan">MON 12/28</span></div>
       <ul class="day-list">
-        <li class="key-event">Adv. Goods Trade &amp; Inv. (Nov) &middot; 8:30 AM ET</li>
-        <li>2Y &amp; 5Y Note Auctions &middot; 1:00 PM ET</li>
-        <li>No S&amp;P 500 / NDX earnings</li>
+        <li>Adv. Goods Trade &amp; Inv. (8:30 AM ET)</li>
+        <li>2Y &amp; 5Y Treasury Auctions (1:00 PM ET)</li>
+        <li>No major S&amp;P 500 earnings</li>
       </ul>
     </div>
-
     <div class="day-card">
       <div class="day-title"><span class="g-text g-cyan">TUE 12/29</span></div>
       <ul class="day-list">
-        <li class="key-event">Case-Shiller Home Prices (Oct) &middot; 9:00 AM ET</li>
-        <li>Light holiday tape &middot; Year-end rebalancing</li>
-        <li>No S&amp;P 500 / NDX earnings</li>
+        <li>Case-Shiller Home Prices (9:00 AM ET)</li>
+        <li>Light holiday institutional volume</li>
+        <li>No major S&amp;P 500 earnings</li>
       </ul>
     </div>
-
     <div class="day-card">
-      <div class="day-title"><span class="g-text g-cyan">WED 12/30</span></div>
+      <div class="day-title"><span class="g-text g-amber">WED 12/30</span></div>
       <ul class="day-list">
-        <li class="key-event">Chicago PMI (Dec) &middot; 9:45 AM ET</li>
-        <li class="key-event">FOMC Meeting Minutes &middot; 2:00 PM ET</li>
-        <li>MBA Mortgage Apps &middot; 7:00 AM ET</li>
+        <li>Chicago PMI (9:45 AM ET)</li>
+        <li class="key-event">FOMC Meeting Minutes (2:00 PM ET)</li>
+        <li>Watch Utilities / rates reaction</li>
       </ul>
     </div>
-
     <div class="day-card">
-      <div class="day-title"><span class="g-text g-amber">THU 12/31</span></div>
+      <div class="day-title"><span class="g-text g-cyan">THU 12/31</span></div>
       <ul class="day-list">
-        <li class="key-event">Initial Jobless Claims &middot; 8:30 AM ET</li>
-        <li class="key-event">New Year's Eve &middot; Final 2026 Session</li>
-        <li>Equities 4:00 PM ET &middot; Bonds 2:00 PM ET</li>
+        <li>Initial Jobless Claims (8:30 AM ET)</li>
+        <li class="key-event">Full Equity Session (4:00 PM ET close)</li>
+        <li>Bonds close early at 2:00 PM ET</li>
       </ul>
     </div>
-
     <div class="day-card">
-      <div class="day-title"><span class="g-text g-amber">FRI 01/01</span></div>
+      <div class="day-title"><span class="g-text g-silver">FRI 1/1</span></div>
       <ul class="day-list">
-        <li class="key-event">New Year's Day &middot; U.S. Markets Closed</li>
-        <li>NYSE, Nasdaq &amp; Bond markets shut</li>
-        <li>2027 opens Mon 1/4 (Jobs Fri 1/8)</li>
+        <li class="key-event">NEW YEAR&rsquo;S DAY &mdash; MARKETS CLOSED</li>
+        <li>4-session holiday week (Mon&ndash;Thu)</li>
+        <li>Plan swing stops ahead of Thu close</li>
       </ul>
     </div>
   </section>
@@ -853,15 +874,8 @@
   <footer class="mantra-wrap">
     <div class="mantra"><span class="g-text g-cyan">LOCATION FIRST &middot; CONFIRMATION SECOND &middot; RISK ALWAYS</span></div>
     <div class="sources-bar" style="margin-top:8px;">
-      <span>Sector Leadership: Live Finviz Broad Stock Groups (Dec 24 Close) &middot; Sub-Industries: Live Industry ETF Proxies &middot; Indexes &amp; EMAs: Google Finance</span>
-      <span>
-        Sources:
-        <a href="https://finviz.com/groups" target="_blank" rel="noopener">Finviz Groups</a> &middot;
-        <a href="https://apnews.com/article/wall-street-stocks-dow-nasdaq-dcbd87ad2f33878336d558458af1d023" target="_blank" rel="noopener">AP Market Recap</a> &middot;
-        <a href="https://ceoeconomy.com/article/nyse-market-close-2026-12-24" target="_blank" rel="noopener">NYSE Close Recap</a> &middot;
-        <a href="https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--december-2026-.html" target="_blank" rel="noopener">Economic Calendar</a> &middot;
-        <a href="https://pro.thestreet.com/earnings/week/2026-12-28" target="_blank" rel="noopener">TheStreet Earnings</a>
-      </span>
+      <span><strong>Sources:</strong> <a href="https://finviz.com/groups">Finviz Group Screener</a> (11 sectors, Dec 24 close) &middot; <a href="https://www.statmuse.com/money/ask/s-and-p-500-chart-2026-year-to-date-month-end-value">StatMuse</a> &middot; <a href="https://www.barchart.com/story/news/9431084/how-major-us-stock-indexes-fared-thursday-12-24-2026">AP/Barchart</a> &middot; <a href="https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm">Vistra Corp. (Dec 21)</a> &middot; <a href="https://pro.thestreet.com/earnings/week/2026-12-28">TheStreet Earnings</a></span>
+      <span>GitHub Pages Ready &middot; <code>index.html</code> (self-contained, zero external files) &middot; KRC 4L/0S Ruleset</span>
     </div>
   </footer>
 
